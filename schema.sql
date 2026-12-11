@@ -1,0 +1,4 @@
+-- The logger does not use MySQL.
+-- Each reading is appended to storage/power_logs.csv.
+-- Open index.php in a browser for the dashboard.
+-- Download CSV or Excel from that page (export.php).
